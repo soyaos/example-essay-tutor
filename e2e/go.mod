@@ -12,9 +12,9 @@ require (
 	github.com/chromedp/chromedp v0.11.2
 	github.com/soyaos/soyaos/pkg/artifact v0.1.0-alpha.1
 	github.com/soyaos/soyaos/pkg/auth v0.1.0-alpha.2
-	github.com/soyaos/soyaos/pkg/kernel v0.1.0-alpha.2
+	github.com/soyaos/soyaos/pkg/kernel v0.1.0-alpha.6
 	github.com/soyaos/soyaos/pkg/openaicompat v0.1.0-alpha.1
-	github.com/soyaos/soyaos/pkg/soyapack v0.1.0-alpha.2
+	github.com/soyaos/soyaos/pkg/soyapack v0.1.0-alpha.5
 )
 
 replace github.com/soyaos/soyaos/pkg/artifact => ../../soyaos/pkg/artifact
@@ -38,7 +38,7 @@ require (
 	github.com/mailru/easyjson v0.7.7 // indirect
 	github.com/richardlehane/mscfb v1.0.6 // indirect
 	github.com/richardlehane/msoleps v1.0.6 // indirect
-	github.com/soyaos/soyaos/pkg/llmcall v0.1.0-alpha.2 // indirect
+	github.com/soyaos/soyaos/pkg/llmcall v0.1.0-alpha.5 // indirect
 	github.com/soyaos/soyaos/pkg/state v0.1.0-alpha.2 // indirect
 	github.com/soyaos/soyaos/pkg/store v0.1.0-alpha.2 // indirect
 	github.com/tiendc/go-deepcopy v1.7.2 // indirect
