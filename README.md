@@ -23,7 +23,7 @@ in production.
 This repo is **a SoyaPack, not a Go program**. It is meant to be:
 
 - Read top-to-bottom in ~5 minutes to learn the v0 Agent shape.
-- Built into a `*.soyapack.tar.zst` archive by `soyaos agent build .`.
+- Built into a `*.soyapack.tar.zst` archive by `soya agent build .`.
 - Deployed into a SoyaOS Solo or kernel instance and invoked via the
   OpenAI-Compat virtual model id `soya:compo`.
 
@@ -50,13 +50,13 @@ The whole flow is meant to fit inside a single 30-second sandbox budget — the
 
 ```bash
 # 1. Build the SoyaPack archive (writes dist/essay-tutor-0.1.0-alpha.0.soyapack.tar.zst).
-soyaos agent build .
+soya agent build .
 
 # 2. Validate the manifest in isolation.
-soyaos agent validate ./soyapack.yaml
+soya agent validate ./soyapack.yaml
 
 # 3. Deploy into a local Solo instance.
-soyaos agent deploy ./dist/essay-tutor-0.1.0-alpha.0.soyapack.tar.zst
+soya agent deploy ./dist/essay-tutor-0.1.0-alpha.0.soyapack.tar.zst
 
 # 4. Invoke via the OpenAI-Compat gateway.
 curl http://localhost:6473/v1/chat/completions \
@@ -76,7 +76,7 @@ run the full lifecycle with a real model, enforce the 30-second limit, and
 write all three artifacts into the ignored `trial-output/` directory:
 
 ```bash
-cd ../soyaos
+cd ../soya
 ./scripts/verify-compo-e2e.sh
 ```
 

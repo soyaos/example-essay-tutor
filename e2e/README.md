@@ -24,7 +24,7 @@ make e2e-verbose
 
 Prerequisites:
 
-- **Sibling checkout of the SoyaOS core monorepo** at `../soyaos`
+- **Sibling checkout of the SoyaOS core monorepo** at `../soya`
   (workspace layout `~/workspace/soyaos/{soyaos,example-essay-tutor}`).
   The published `github.com/soyaos/soyaos v0.1.0-alpha.0` predates
   `pkg/artifact.PDFRenderer` and the pack-agent chain, so `e2e/go.mod`
